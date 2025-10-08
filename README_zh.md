@@ -1,6 +1,8 @@
-# Markdown转HTML模块化工具
+# Kepper
 
-这是一个模块化的Markdown转HTML工具，将原有的三个Python文件重构为可复用的模块。
+目前这是一个模块化的Markdown转HTML工具。
+
+目标是将其打造为一个能自动将各种文件的信息按照文件层级结构转移到网页端，方便随时随地查看的工具。
 
 ## 模块结构
 
@@ -113,6 +115,7 @@ server.start_server()
 - Markdown
 
 安装依赖：
+
 ```bash
 pip install flask markdown
 ```
