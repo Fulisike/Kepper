@@ -1,6 +1,7 @@
 output/
 .*/
 __pycache__/
+preparations/
 *.json
 *.txt
 *.log
