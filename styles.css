@@ -6,6 +6,14 @@ body, html {
     height: 100%;
 }
 
+body {
+    display: flex;
+    flex-direction: row;
+    background: #f5f6fa;
+    min-width: 320px;
+    overflow: hidden; /* 禁止整个页面滚动 */
+}
+
 .container {
     display: flex;
     height: 100vh; /* 确保容器占满整个视口高度 */
@@ -14,11 +22,13 @@ body, html {
 /* 左侧边栏样式 */
 .sidebar {
     width: 280px; /* 固定宽度 */
-    background-color: #f4f4f4;
-    padding: 20px;
-    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
-    overflow-y: auto; /* 允许垂直滚动 */
-    flex-shrink: 0; /* 防止侧边栏被压缩 */
+    height: 100vh;
+    overflow-y: auto;
+    background: #fff;
+    border-right: 1px solid #eee;
+    box-shadow: 1px 0 8px rgba(0,0,0,0.04);
+    position: relative;
+    z-index: 2;
 }
 
 .sidebar h2 {
@@ -54,7 +64,88 @@ body, html {
 
 /* 主体内容区域样式 */
 .main-content {
-    flex-grow: 1; /* 占据剩余空间 */
-    padding: 20px;
-    overflow-y: auto; /* 允许主体内容滚动 */
+    flex: 1 1 0%; /* 占满剩余空间 */
+    height: 100vh;
+    /* 新增：更改盒模型，让 padding 包含在 height 100vh 内 */
+    box-sizing: border-box; 
+    overflow-y: auto; /* 确保内容超出时，在 main-content 内部滚动 */
+    overflow-x: hidden; /* 禁止横向滚动 */
+    padding: 64px 120px;
+    background: #fff;
+    border-radius: 0 12px 12px 0;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    word-break: break-word; /* 强制长文本换行 */
+    overflow-wrap: break-word; /* 兼容性换行 */
+    position: relative;
+    z-index: 1;
+    min-width: 0; /* 防止内容撑破布局 */
+}
+
+/* 图片自适应 */
+.main-content img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 16px auto;
+    border-radius: 6px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.07);
+}
+
+/* 代码块美化 */
+.main-content pre, .main-content code {
+    font-family: 'Fira Mono', 'Consolas', 'Menlo', monospace;
+    background: #f6f8fa;
+    color: #333;
+    border-radius: 6px;
+    padding: 2px 4px;
+    font-size: 15px;
+    overflow-x: auto;
+    line-height: 1.6;
+}
+
+.main-content code {
+    word-break: break-all;
+}
+
+.main-content pre {
+    margin: 18px 0;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.04);
+
+    /* 确保代码块内容不会溢出父容器 */
+    max-width: 100%; 
+    
+    /* 这是关键：允许内容横向滚动 */
+    overflow-x: auto;
+    
+    /* 确保代码块内部内容在必要时换行 */
+    white-space: pre-wrap; /* 允许换行，但保留原始空格格式 */
+    word-wrap: break-word; /* 针对超长单词/URL进行断词 */
+}
+
+/* 数学公式美化（KaTeX/MathJax） */
+.main-content .katex, .main-content .math {
+    font-size: 1.15em;
+    text-align: center;
+    margin: 18px 0;
+    color: #222;
+}
+
+/* 表格样式优化 */
+.main-content table {
+    display: block;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.main-content th, .main-content td {
+    word-break: break-all;
+    overflow-wrap: break-word;
+}
+
+/* 响应式适配 */
+@media (max-width: 600px) {
+    .main-content {
+        padding: 12px 4px;
+        max-width: 100%;
+    }
 }

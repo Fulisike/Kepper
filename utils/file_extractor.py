@@ -13,7 +13,7 @@ from typing import Dict, List, Any
 class FileExtractor:
     """文件提取器类，用于提取目录中的Markdown文件内容"""
     
-    def __init__(self, log_file: str = 'file_extractor.log'):
+    def __init__(self, keep_json = False, log_file: str = 'file_extractor.log'):
         """
         初始化文件提取器
         
@@ -21,6 +21,7 @@ class FileExtractor:
             log_file: 日志文件名
         """
         self.log_file = log_file
+        self.keep_json = keep_json
         self._setup_logging()
     
     def _setup_logging(self):
@@ -68,6 +69,10 @@ class FileExtractor:
                             # 逐行读取文件内容并存储
                             content = [line.strip() for line in f]
                             # 文件名作为键，内容列表作为值
+                            if file.endswith('.md'):
+                                file = file[:-3]
+                            elif file.endswith('.txt'):
+                                file = file[:-4]
                             valid_files[file] = content
                     except Exception as e:
                         logging.error(f"Failed to read file {file_path}: {e}")
@@ -92,10 +97,11 @@ class FileExtractor:
             实际保存的文件名
         """
         filename = base_filename
-        counter = 1
-        while os.path.exists(filename):
-            filename = f"file_structure{counter}.json"
-            counter += 1
+        if self.keep_json:
+            counter = 1
+            while os.path.exists(filename):
+                filename = f"file_structure{counter}.json"
+                counter += 1
 
         with open(filename, 'w', encoding='utf-8') as json_file:
             json.dump(data, json_file, ensure_ascii=False, indent=4)
