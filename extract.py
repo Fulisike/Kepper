@@ -15,12 +15,21 @@ def extract_file_contents(root_path):
         return file_structure
 
     for root, _, files in os.walk(root_path):
+        # --- 新增判断 ---
+        # 检查当前目录中是否存在任何 .md 文件
+        # 如果一个 .md 文件都没有，则使用 continue 跳过当前整个目录
+        if not any(file.endswith('.md') for file in files):
+            logging.info(f"Skipping directory with no .md files: {root}")
+            continue
+        # --- 修改结束 ---
+
         # 获取当前目录相对根目录的路径
         relative_dir = os.path.relpath(root, root_path)  # 例如: "Day01-20"
         
         # 收集当前目录中符合条件的文件
         valid_files = {}
         for file in files:
+            # 既然已经确认有.md文件，我们依然提取.md和.txt文件
             if file.endswith('.md') or file.endswith('.txt'):
                 file_path = os.path.join(root, file)
                 logging.info(f"Processing file: {file_path}")
@@ -60,8 +69,12 @@ def main():
     absolute_path = input("Enter the absolute path of the directory: ").strip()
     file_info = extract_file_contents(absolute_path)
     
-    # 保存结果到 JSON 文件
-    save_json(file_info)
+    # 只有在提取到内容时才保存
+    if file_info:
+        save_json(file_info)
+    else:
+        print("No directories with markdown files were found. Nothing to save.")
+        logging.warning("Extraction resulted in empty data. No JSON file was created.")
 
 if __name__ == "__main__":
     main()

@@ -2,6 +2,7 @@ import json
 import os
 import shutil
 from pathlib import Path
+import markdown
 
 class HtmlBookGenerator:
     """
@@ -21,7 +22,6 @@ class HtmlBookGenerator:
         self.css_path = Path(css_path)
         self.structure_data = self._load_json()
         
-        # HTML 页面模板
         self.html_template = """
 <!DOCTYPE html>
 <html lang="zh-CN">
@@ -42,7 +42,9 @@ class HtmlBookGenerator:
 
         <main class="main-content">
             <h1>{title}</h1>
-            <p>{content}</p>
+            <div class="markdown-body">
+                {content}
+            </div>
         </main>
     </div>
 </body>
@@ -62,7 +64,6 @@ class HtmlBookGenerator:
         """将标题转换为安全的文件或目录名。"""
         return "".join(c for c in name if c.isalnum() or c in (' ', '.', '_', '-')).rstrip().replace(' ', '_')
 
-    # --- 主要修改部分 ---
     def _generate_sidebar_html(self, data, current_path_parts):
         """
         递归生成侧边栏的 HTML <ul> 列表。
@@ -86,18 +87,12 @@ class HtmlBookGenerator:
                 item_path_parts = path_prefix_parts + [sanitized_key]
                 
                 if isinstance(value, dict):
-                    # 如果是字典（非叶子节点），则创建一个不可点击的加粗标题
                     html += f'<li><strong>{key}</strong>\n'
-                    # 递归构建子列表
                     html += build_list(value, item_path_parts)
                     html += '</li>\n'
                 else:
-                    # 如果是字符串（叶子节点），则创建一个可点击的链接
-                    # 修正：当文件在根目录时，不需要前缀
                     href_parts = [css_relative_path_base] + item_path_parts
-                    print(href_parts)
                     href = "/".join(href_parts) + ".html"
-                    # 移除可能的多余斜杠
                     href = href.lstrip('/')
 
                     html += f'<li><a href="{href}">{key}</a></li>\n'
@@ -105,7 +100,6 @@ class HtmlBookGenerator:
             return html
 
         return build_list(data, [])
-    # --- 修改结束 ---
 
     def _generate_pages_recursively(self, data, current_path_parts):
         """
@@ -122,21 +116,29 @@ class HtmlBookGenerator:
                 self._generate_pages_recursively(value, new_path_parts)
             else:
                 new_path_parts[-1] += '.html'
-                page_path = self.output_dir.joinpath(*new_path_parts)#.with_suffix('.html')
+                page_path = self.output_dir.joinpath(*new_path_parts)
                 page_path.parent.mkdir(parents=True, exist_ok=True)
                 
-                # 为当前页面生成侧边栏 HTML
                 sidebar_html = self._generate_sidebar_html(self.structure_data, new_path_parts)
 
-                # 计算 CSS 文件的相对路径
                 depth = len(new_path_parts)
                 css_relative_path = ('../' * (depth - 1)) + self.css_path.name
+                
+                # --- 修复部分 ---
+                # 检查 `value` 是否为列表，如果是，则将其合并为单个字符串
+                page_content = value
+                if isinstance(value, list):
+                    page_content = "\n".join(str(item) for item in value)
+
+                # 使用 markdown 库将内容字符串转换为 HTML
+                html_from_markdown = markdown.markdown(str(page_content), extensions=['fenced_code', 'tables'])
+                # --- 修复结束 ---
                 
                 content_html = self.html_template.format(
                     title=key,
                     css_path=css_relative_path,
                     sidebar_html=sidebar_html,
-                    content=value
+                    content=html_from_markdown
                 )
 
                 with open(page_path, 'w', encoding='utf-8') as f:
@@ -207,9 +209,16 @@ class HtmlBookGenerator:
 
 
 if __name__ == '__main__':
-    JSON_FILE = "directory_structure.json"
+    JSON_FILE = "file_structure1.json"
     CSS_FILE = "styles.css"
     OUTPUT_FOLDER = "output"
+
+    try:
+        import markdown
+    except ImportError:
+        print("错误：缺少 'markdown' 库。")
+        print("请运行 'pip install markdown' 来安装它。")
+        exit()
 
     if not os.path.exists(JSON_FILE) or not os.path.exists(CSS_FILE):
         print(f"错误：请确保 {JSON_FILE} 和 {CSS_FILE} 文件与此脚本在同一目录下。")

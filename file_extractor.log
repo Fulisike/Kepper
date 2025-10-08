@@ -526,3 +526,183 @@
 2025-10-02 14:35:57,937 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\知乎问题回答.md
 2025-10-02 14:35:57,948 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\那些年我们踩过的那些坑.md
 2025-10-02 14:35:58,007 - INFO - File information saved to file_structure.json
+2025-10-08 13:19:18,135 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Python学习资源汇总.md
+2025-10-08 13:19:18,145 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\README.md
+2025-10-08 13:19:18,154 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\更新日志.md
+2025-10-08 13:19:18,160 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\01.初识Python.md
+2025-10-08 13:19:18,167 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\02.第一个Python程序.md
+2025-10-08 13:19:18,173 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\03.Python语言中的变量.md
+2025-10-08 13:19:18,179 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\04.Python语言中的运算符.md
+2025-10-08 13:19:18,186 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\05.分支结构.md
+2025-10-08 13:19:18,192 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\06.循环结构.md
+2025-10-08 13:19:18,198 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\07.分支和循环结构实战.md
+2025-10-08 13:19:18,203 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\08.常用数据结构之列表-1.md
+2025-10-08 13:19:18,208 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\09.常用数据结构之列表-2.md
+2025-10-08 13:19:18,213 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\10.常用数据结构之元组.md
+2025-10-08 13:19:18,218 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\11.常用数据结构之字符串.md
+2025-10-08 13:19:18,223 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\12.常用数据结构之集合.md
+2025-10-08 13:19:18,228 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\13.常用数据结构之字典.md
+2025-10-08 13:19:18,233 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\14.函数和模块.md
+2025-10-08 13:19:18,239 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\15.函数应用实战.md
+2025-10-08 13:19:18,240 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\16.函数使用进阶.md
+2025-10-08 13:19:18,250 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\17.函数高级应用.md
+2025-10-08 13:19:18,255 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\18.面向对象编程入门.md
+2025-10-08 13:19:18,261 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\19.面向对象编程进阶.md
+2025-10-08 13:19:18,265 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\20.面向对象编程应用.md
+2025-10-08 13:19:18,271 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\res
+2025-10-08 13:19:18,271 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\res\day01
+2025-10-08 13:19:18,271 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\res\day02
+2025-10-08 13:19:18,271 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\res\day06
+2025-10-08 13:19:18,271 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\res\day09
+2025-10-08 13:19:18,271 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\res\day11
+2025-10-08 13:19:18,271 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\res\day12
+2025-10-08 13:19:18,271 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\res\day13
+2025-10-08 13:19:18,271 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\res\day14
+2025-10-08 13:19:18,271 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day01-20\res\day18
+2025-10-08 13:19:18,273 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day21-30\21.文件读写和异常处理.md
+2025-10-08 13:19:18,276 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day21-30\22.对象的序列化和反序列化.md
+2025-10-08 13:19:18,284 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day21-30\23.Python读写CSV文件.md
+2025-10-08 13:19:18,290 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day21-30\24.Python读写Excel文件-1.md
+2025-10-08 13:19:18,296 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day21-30\25.Python读写Excel文件-2.md
+2025-10-08 13:19:18,301 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day21-30\26.Python操作Word和PowerPoint文件.md
+2025-10-08 13:19:18,308 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day21-30\27.Python操作PDF文件.md
+2025-10-08 13:19:18,313 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day21-30\28.Python处理图像.md
+2025-10-08 13:19:18,319 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day21-30\29.Python发送邮件和短信.md
+2025-10-08 13:19:18,325 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day21-30\30.正则表达式的应用.md
+2025-10-08 13:19:18,330 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day21-30\res
+2025-10-08 13:19:18,331 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day31-35\31.Python语言进阶.md
+2025-10-08 13:19:18,335 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day31-35\32-33.Web前端入门.md
+2025-10-08 13:19:18,375 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day31-35\34-35.玩转Linux操作系统.md
+2025-10-08 13:19:18,386 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day31-35\code
+2025-10-08 13:19:18,386 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day31-35\res
+2025-10-08 13:19:18,387 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day36-45\36.关系型数据库和MySQL概述.md
+2025-10-08 13:19:18,395 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day36-45\37.SQL详解之DDL.md
+2025-10-08 13:19:18,406 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day36-45\38.SQL详解之DML.md
+2025-10-08 13:19:18,418 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day36-45\39.SQL详解之DQL.md
+2025-10-08 13:19:18,426 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day36-45\40.SQL详解之DCL.md
+2025-10-08 13:19:18,432 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day36-45\41.MySQL新特性.md
+2025-10-08 13:19:18,440 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day36-45\42.视图、函数和过程.md
+2025-10-08 13:19:18,453 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day36-45\43.索引.md
+2025-10-08 13:19:18,464 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day36-45\44.Python接入MySQL数据库.md
+2025-10-08 13:19:18,474 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day36-45\45.大数据平台和HiveSQL.md
+2025-10-08 13:19:18,484 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day36-45\code
+2025-10-08 13:19:18,484 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day36-45\code\contact
+2025-10-08 13:19:18,485 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day36-45\code\message
+2025-10-08 13:19:18,485 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day36-45\res
+2025-10-08 13:19:18,485 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day46-60\46.Django快速上手.md
+2025-10-08 13:19:18,497 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day46-60\47.深入模型.md
+2025-10-08 13:19:18,505 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day46-60\48.静态资源和Ajax请求.md
+2025-10-08 13:19:18,530 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day46-60\49.Cookie和Session.md
+2025-10-08 13:19:18,540 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day46-60\50.制作报表.md
+2025-10-08 13:19:18,562 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day46-60\51.日志和调试工具栏.md
+2025-10-08 13:19:18,573 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day46-60\52.中间件的应用.md
+2025-10-08 13:19:18,586 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day46-60\53.前后端分离开发入门.md
+2025-10-08 13:19:18,606 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day46-60\54.RESTful架构和DRF入门.md
+2025-10-08 13:19:18,622 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day46-60\55.RESTful架构和DRF进阶.md
+2025-10-08 13:19:18,633 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day46-60\56.使用缓存.md
+2025-10-08 13:19:18,642 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day46-60\57.接入三方平台.md
+2025-10-08 13:19:18,652 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day46-60\58.异步任务和定时任务.md
+2025-10-08 13:19:18,657 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day46-60\59.单元测试.md
+2025-10-08 13:19:18,663 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day46-60\60.项目上线.md
+2025-10-08 13:19:18,668 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day46-60\res
+2025-10-08 13:19:18,668 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day61-65\61.网络数据采集概述.md
+2025-10-08 13:19:18,679 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day61-65\62.用Python获取网络资源-1.md
+2025-10-08 13:19:18,685 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day61-65\62.用Python解析HTML页面-2.md
+2025-10-08 13:19:18,691 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day61-65\63.Python中的并发编程-1.md
+2025-10-08 13:19:18,697 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day61-65\63.Python中的并发编程-2.md
+2025-10-08 13:19:18,701 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day61-65\63.Python中的并发编程-3.md
+2025-10-08 13:19:18,708 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day61-65\63.并发编程在爬虫中的应用.md
+2025-10-08 13:19:18,712 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day61-65\64.使用Selenium抓取网页动态内容.md
+2025-10-08 13:19:18,719 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day61-65\65.爬虫框架Scrapy简介.md
+2025-10-08 13:19:18,725 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day61-65\res
+2025-10-08 13:19:18,725 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\66.数据分析概述.md
+2025-10-08 13:19:18,731 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\67.环境准备.md
+2025-10-08 13:19:18,737 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\68.NumPy的应用-1.md
+2025-10-08 13:19:18,741 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\69.NumPy的应用-2.md
+2025-10-08 13:19:18,749 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\70.NumPy的应用-3.md
+2025-10-08 13:19:18,754 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\71.NumPy的应用-4.md
+2025-10-08 13:19:18,759 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\72.深入浅出pandas-1.md
+2025-10-08 13:19:18,764 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\73.深入浅出pandas-2.md
+2025-10-08 13:19:18,768 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\74.深入浅出pandas-3.md
+2025-10-08 13:19:18,775 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\75.深入浅出pandas-4.md
+2025-10-08 13:19:18,780 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\76.深入浅出pandas-5.md
+2025-10-08 13:19:18,785 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\77.深入浅出pandas-6.md
+2025-10-08 13:19:18,790 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\78.数据可视化-1.md
+2025-10-08 13:19:18,795 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\79.数据可视化-2.md
+2025-10-08 13:19:18,800 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\80.数据可视化-3.md
+2025-10-08 13:19:18,806 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\code
+2025-10-08 13:19:18,811 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\code\res
+2025-10-08 13:19:18,812 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\code\res\.ipynb_checkpoints
+2025-10-08 13:19:18,812 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\code\res\jobs
+2025-10-08 13:19:18,812 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day66-80\res
+2025-10-08 13:19:18,812 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day81-90\81.浅谈机器学习.md
+2025-10-08 13:19:18,819 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day81-90\82.k最近邻算法.md
+2025-10-08 13:19:18,826 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day81-90\83.决策树和随机森林.md
+2025-10-08 13:19:18,835 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day81-90\84.朴素贝叶斯算法.md
+2025-10-08 13:19:18,842 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day81-90\85.回归模型.md
+2025-10-08 13:19:18,848 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day81-90\86.K-Means聚类算法.md
+2025-10-08 13:19:18,855 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day81-90\87.集成学习算法.md
+2025-10-08 13:19:18,860 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day81-90\88.神经网络模型.md
+2025-10-08 13:19:18,865 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day81-90\89.自然语言处理入门.md
+2025-10-08 13:19:18,874 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day81-90\90.机器学习实战.md
+2025-10-08 13:19:18,885 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day81-90\res
+2025-10-08 13:19:18,886 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day91-100\100.补充内容.md
+2025-10-08 13:19:18,896 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day91-100\91.团队项目开发的问题和解决方案.md
+2025-10-08 13:19:18,904 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day91-100\92.Docker容器技术详解.md
+2025-10-08 13:19:18,911 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day91-100\93.MySQL性能优化.md
+2025-10-08 13:19:18,924 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day91-100\94.网络API接口设计.md
+2025-10-08 13:19:18,931 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day91-100\95.使用Django开发商业项目.md
+2025-10-08 13:19:18,942 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day91-100\96.软件测试和自动化测试.md
+2025-10-08 13:19:18,948 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day91-100\97.电商网站技术要点剖析.md
+2025-10-08 13:19:18,956 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day91-100\98.项目部署上线和性能调优.md
+2025-10-08 13:19:18,963 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\Day91-100\99.面试中的公共问题.md
+2025-10-08 13:19:18,968 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\Day91-100\res
+2025-10-08 13:19:18,968 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\res
+2025-10-08 13:19:18,968 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课
+2025-10-08 13:19:18,968 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\年薪50W+的Python程序员如何写代码.md
+2025-10-08 13:19:18,977 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code
+2025-10-08 13:19:18,977 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Java
+2025-10-08 13:19:18,977 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Java\opencourse
+2025-10-08 13:19:18,977 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Java\opencourse\out
+2025-10-08 13:19:18,977 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Java\opencourse\out\production
+2025-10-08 13:19:18,977 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Java\opencourse\out\production\opencourse
+2025-10-08 13:19:18,977 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Java\opencourse\out\production\opencourse\META-INF
+2025-10-08 13:19:18,981 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Java\opencourse\out\production\opencourse\org
+2025-10-08 13:19:18,981 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Java\opencourse\out\production\opencourse\org\mobiletrain
+2025-10-08 13:19:18,981 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Java\opencourse\src
+2025-10-08 13:19:18,981 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Java\opencourse\src\org
+2025-10-08 13:19:18,981 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Java\opencourse\src\org\mobiletrain
+2025-10-08 13:19:18,981 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Python
+2025-10-08 13:19:18,981 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Python\opencourse
+2025-10-08 13:19:18,982 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Python\opencourse\part01
+2025-10-08 13:19:18,982 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Python\opencourse\part02
+2025-10-08 13:19:18,982 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Python\opencourse\part03
+2025-10-08 13:19:18,982 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\code\Python\opencourse\part04
+2025-10-08 13:19:18,982 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\年薪50W+的Python程序员如何写代码\res
+2025-10-08 13:19:18,982 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\公开课\第04次公开课-好玩的Python\好玩的Python.md
+2025-10-08 13:19:18,994 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\第04次公开课-好玩的Python\code
+2025-10-08 13:19:18,995 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\第04次公开课-好玩的Python\code\resources
+2025-10-08 13:19:18,995 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\第04次公开课-好玩的Python\res
+2025-10-08 13:19:18,995 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\公开课\第05次公开课-算法入门系列1-周而复始\算法入门系列1-周而复始.md
+2025-10-08 13:19:19,001 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\第05次公开课-算法入门系列1-周而复始\code
+2025-10-08 13:19:19,001 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\公开课\第06次公开课-算法入门系列2-在水一方\算法入门系列2 - 在水一方.md
+2025-10-08 13:19:19,006 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\第06次公开课-算法入门系列2-在水一方\code
+2025-10-08 13:19:19,006 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\公开课\第06次公开课-算法入门系列2-在水一方\res
+2025-10-08 13:19:19,011 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\PEP8风格指南.md
+2025-10-08 13:19:19,018 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\Python之禅的最佳翻译.md
+2025-10-08 13:19:19,028 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\Python参考书籍.md
+2025-10-08 13:19:19,034 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\Python容器使用小技巧.md
+2025-10-08 13:19:19,039 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\Python编程惯例.md
+2025-10-08 13:19:19,046 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\一个小例子助你彻底理解协程.md
+2025-10-08 13:19:19,053 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\使用Hexo搭建自己的博客.md
+2025-10-08 13:19:19,064 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\分享几张学习路线图.md
+2025-10-08 13:19:19,068 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\如何快速驾驭 pandas 库.md
+2025-10-08 13:19:19,079 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\常见反爬策略及应对方案.md
+2025-10-08 13:19:19,085 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\我为什么选择了Python.md
+2025-10-08 13:19:19,089 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\接口文档参考示例.md
+2025-10-08 13:19:19,099 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\用函数还是用复杂的表达式.md
+2025-10-08 13:19:19,107 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\知乎问题回答.md
+2025-10-08 13:19:19,122 - INFO - Processing file: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\那些年我们踩过的那些坑.md
+2025-10-08 13:19:19,134 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\code
+2025-10-08 13:19:19,134 - INFO - Skipping directory with no .md files: C:\Users\30136\Desktop\Python-100-Days-master\番外篇\res
+2025-10-08 13:19:19,157 - INFO - File information saved to file_structure1.json
